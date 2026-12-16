@@ -1,0 +1,22 @@
+{
+  "name": "hku-shanghai-campus-models",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "export:glb": "tsx scripts/export-model.ts"
+  },
+  "dependencies": {
+    "three": "0.181.2",
+    "@napi-rs/canvas": "1.1.1"
+  },
+  "devDependencies": {
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "@types/three": "0.181.0",
+    "@types/node": "24.19.2"
+  }
+}
